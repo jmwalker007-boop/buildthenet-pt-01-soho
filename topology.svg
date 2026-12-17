@@ -34,6 +34,6 @@ svg{color-scheme:light dark}
 <text class="t lbl" text-anchor="middle" x="347.0" y="430.0">PC-2</text>
 <text class="t sub" text-anchor="middle" x="347.0" y="445.0">PC</text>
 <rect class="dev" fill="none" stroke="currentColor" rx="8" x="169.0" y="92.0" width="132" height="46"/>
-<text class="t lbl" text-anchor="middle" x="235.0" y="113.0">Router-1</text>
+<text class="t lbl" text-anchor="middle" x="235.0" y="113.0">name</text>
 <text class="t sub" text-anchor="middle" x="235.0" y="128.0">ROUTER</text>
 </svg>
