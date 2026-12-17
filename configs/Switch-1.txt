@@ -115,4 +115,5 @@ interface Console
 !
 interface Vlan1
  shutdown
+ip route 0.0.0.0 0.0.0.0 192.168.3.2
 end
